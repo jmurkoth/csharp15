@@ -1,0 +1,4 @@
+GET http://localhost:5000/greeting?name=Justin
+
+### Missing name
+GET http://localhost:5000/greeting
